@@ -1,12 +1,8 @@
 metric,value
 schema_version,1.0
-timestamp,2026-12-23T18:41:35.805911Z
-commit_sha,8bd8a7a70dbf0057c585deba73ab65c3a1aee7c9
-commit_message,"Tests for parsing, extraction, prefixes and separators in embody.naming
-
-Tests only.
-
-Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"
+timestamp,2026-12-23T18:41:45.256793Z
+commit_sha,c9737917d6b299efa3e6bf8f8ea43878fbce3918
+commit_message,Merge 8bd8a7a70dbf0057c585deba73ab65c3a1aee7c9 into 3dad1527cf13c4fe3b4a4d6ebbddc9dc8acce287
 python_version,3.10
 metrics.umpyre_stats.num_functions,130
 metrics.umpyre_stats.num_classes,28
@@ -35,4 +31,4 @@ metrics.coverage.branch_coverage,0.0
 metrics.coverage.statements_covered,0
 metrics.coverage.statements_total,0
 metrics.coverage.error,No coverage file found
-collection_duration_seconds,0.8434152603149414
+collection_duration_seconds,0.9219467639923096
