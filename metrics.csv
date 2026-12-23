@@ -1,10 +1,8 @@
 metric,value
 schema_version,1.0
-timestamp,2026-12-23T18:47:50.154068Z
-commit_sha,e9c3d48433858698f3b523cc26c32a86a0194890
-commit_message,"Tests for extract as written and for a backslash separator
-
-Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"
+timestamp,2026-12-23T18:47:53.139066Z
+commit_sha,59d89b12533a77a2550e7ce8192a99071afeddf5
+commit_message,Merge e9c3d48433858698f3b523cc26c32a86a0194890 into 3dad1527cf13c4fe3b4a4d6ebbddc9dc8acce287
 python_version,3.10
 metrics.umpyre_stats.num_functions,130
 metrics.umpyre_stats.num_classes,28
@@ -33,4 +31,4 @@ metrics.coverage.branch_coverage,0.0
 metrics.coverage.statements_covered,0
 metrics.coverage.statements_total,0
 metrics.coverage.error,No coverage file found
-collection_duration_seconds,0.6969966888427734
+collection_duration_seconds,0.7508738040924072
