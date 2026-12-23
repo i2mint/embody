@@ -1,23 +1,23 @@
 metric,value
 schema_version,1.0
-timestamp,2026-12-23T15:52:12.341675Z
+timestamp,2026-12-23T15:52:22.618056Z
 commit_sha,c2caa21499fb11f7463893d87ab3f348fafc445e
 commit_message,"embody.naming is dol.naming (#4)
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"
 python_version,3.10
-metrics.umpyre_stats.num_functions,5986
-metrics.umpyre_stats.num_classes,1515
-metrics.umpyre_stats.total_lines,238711
-metrics.umpyre_stats.empty_lines,29460
-metrics.umpyre_stats.comment_lines,13159
-metrics.umpyre_stats.docs_lines,28340
-metrics.umpyre_stats.function_lines,98502
-metrics.umpyre_stats.empty_lines_ratio,0.12341282973972711
-metrics.umpyre_stats.comment_lines_ratio,0.05512523511694057
-metrics.umpyre_stats.function_lines_ratio,0.4126412272580652
-metrics.umpyre_stats.mean_lines_per_function,16.455395923822252
-metrics.umpyre_stats.files_analyzed,564
+metrics.umpyre_stats.num_functions,6288
+metrics.umpyre_stats.num_classes,1576
+metrics.umpyre_stats.total_lines,244924
+metrics.umpyre_stats.empty_lines,30497
+metrics.umpyre_stats.comment_lines,13540
+metrics.umpyre_stats.docs_lines,29235
+metrics.umpyre_stats.function_lines,102824
+metrics.umpyre_stats.empty_lines_ratio,0.12451617644657118
+metrics.umpyre_stats.comment_lines_ratio,0.05528245496562199
+metrics.umpyre_stats.function_lines_ratio,0.41982002580392286
+metrics.umpyre_stats.mean_lines_per_function,16.352417302798983
+metrics.umpyre_stats.files_analyzed,575
 metrics.umpyre_stats.pypi_version,0.1.11
 metrics.workflow_status.last_run_status,success
 metrics.workflow_status.last_success_timestamp,2026-12-23T15:51:43Z
@@ -38,4 +38,4 @@ metrics.coverage.branch_coverage,0.0
 metrics.coverage.statements_covered,0
 metrics.coverage.statements_total,0
 metrics.coverage.error,No coverage file found
-collection_duration_seconds,2.521083116531372
+collection_duration_seconds,3.500462293624878
