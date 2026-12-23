@@ -1,5 +1,5 @@
 {
-  "collection_duration_seconds": 0.9219467639923096,
+  "collection_duration_seconds": 0.7115025520324707,
   "commit_message": "Merge 8bd8a7a70dbf0057c585deba73ab65c3a1aee7c9 into 3dad1527cf13c4fe3b4a4d6ebbddc9dc8acce287",
   "commit_sha": "c9737917d6b299efa3e6bf8f8ea43878fbce3918",
   "metrics": {
@@ -33,14 +33,14 @@
     },
     "workflow_status": {
       "last_run_status": "success",
-      "last_success_timestamp": "2026-12-23T15:54:24Z",
+      "last_success_timestamp": "2026-12-23T18:41:40Z",
       "recent_failure_count": 0,
-      "run_url": "https://github.com/i2mint/embody/actions/runs/51374401270",
+      "run_url": "https://github.com/i2mint/embody/actions/runs/51409457091",
       "total_runs_analyzed": 10
     }
   },
   "python_version": "3.10",
   "schema_version": "1.0",
-  "timestamp": "2026-12-23T18:41:45.256793Z",
+  "timestamp": "2026-12-23T18:41:50.854113Z",
   "workflow_status": {}
 }
