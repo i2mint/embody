@@ -1,7 +1,7 @@
 {
-  "collection_duration_seconds": 3.500462293624878,
-  "commit_message": "embody.naming is dol.naming (#4)\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
-  "commit_sha": "c2caa21499fb11f7463893d87ab3f348fafc445e",
+  "collection_duration_seconds": 0.7041325569152832,
+  "commit_message": "Tests for parsing, extraction, prefixes and separators in embody.naming\n\nTests only.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+  "commit_sha": "8bd8a7a70dbf0057c585deba73ab65c3a1aee7c9",
   "metrics": {
     "coverage": {
       "branch_coverage": 0.0,
@@ -11,37 +11,36 @@
       "statements_total": 0
     },
     "umpyre_stats": {
-      "comment_lines": 13540,
-      "comment_lines_ratio": 0.05528245496562199,
-      "docs_lines": 29235,
-      "empty_lines": 30497,
-      "empty_lines_ratio": 0.12451617644657118,
-      "files_analyzed": 575,
-      "function_lines": 102824,
-      "function_lines_ratio": 0.41982002580392286,
-      "mean_lines_per_function": 16.352417302798983,
-      "num_classes": 1576,
-      "num_functions": 6288,
-      "pypi_version": "0.1.11",
-      "total_lines": 244924
+      "comment_lines": 141,
+      "comment_lines_ratio": 0.04685942173479561,
+      "docs_lines": 916,
+      "empty_lines": 576,
+      "empty_lines_ratio": 0.1914257228315055,
+      "files_analyzed": 13,
+      "function_lines": 2073,
+      "function_lines_ratio": 0.6889332003988036,
+      "mean_lines_per_function": 15.946153846153846,
+      "num_classes": 28,
+      "num_functions": 130,
+      "pypi_version": "0.1.12",
+      "total_lines": 3009
     },
     "wily": {
-      "cyclomatic_avg": 0.0,
-      "error": "wily report failed: Usage: wily report [OPTIONS] FILE [METRICS]...\nTry 'wily report --help' for help.\n\nError: Invalid value for '-f' / '--format': 'json' is not one of 'CONSOLE', 'HTML'.\n",
-      "files_analyzed": 0,
-      "maintainability_index": 0.0,
-      "total_loc": 0
+      "cyclomatic_avg": 2.8526315789473684,
+      "files_analyzed": 18,
+      "maintainability_index": 68.83505701020525,
+      "total_loc": 3608
     },
     "workflow_status": {
       "last_run_status": "success",
-      "last_success_timestamp": "2026-12-23T15:51:43Z",
+      "last_success_timestamp": "2026-12-23T15:54:24Z",
       "recent_failure_count": 0,
-      "run_url": "https://github.com/i2mint/embody/actions/runs/51373818061",
+      "run_url": "https://github.com/i2mint/embody/actions/runs/51374401270",
       "total_runs_analyzed": 10
     }
   },
   "python_version": "3.10",
   "schema_version": "1.0",
-  "timestamp": "2026-12-23T15:52:22.618056Z",
+  "timestamp": "2026-12-23T18:41:29.604741Z",
   "workflow_status": {}
 }
