@@ -1,38 +1,38 @@
 {
   "schema_version": 1,
-  "built_at": "2026-11-21T17:39:29Z",
+  "built_at": "2026-12-23T15:53:19Z",
   "package": {
     "name": "embody",
-    "version": "0.1.11",
+    "version": "0.1.12",
     "display_name": "embody",
     "source": "pyproject.toml"
   },
   "git": {
     "available": true,
-    "commit": "4b5c8635db102aa9c74350eaf985b51335e53d54",
-    "short_commit": "4b5c863",
+    "commit": "3dad1527cf13c4fe3b4a4d6ebbddc9dc8acce287",
+    "short_commit": "3dad152",
     "branch": "master",
     "tags": [
-      "0.1.11"
+      "0.1.12"
     ],
     "dirty": false,
     "remote_url": "https://github.com/i2mint/embody",
-    "commit_url": "https://github.com/i2mint/embody/commit/4b5c8635db102aa9c74350eaf985b51335e53d54",
+    "commit_url": "https://github.com/i2mint/embody/commit/3dad1527cf13c4fe3b4a4d6ebbddc9dc8acce287",
     "error": null
   },
   "ci": {
     "provider": "github",
     "repository": "i2mint/embody",
-    "sha": "2c921f5f3f6ec8ab32a89dabc524bf5cd2f396a6",
+    "sha": "c2caa21499fb11f7463893d87ab3f348fafc445e",
     "sha_in_history": true,
     "ref": "refs/heads/master",
     "ref_name": "master",
-    "run_id": "44931097266",
-    "run_url": "https://github.com/i2mint/embody/actions/runs/44931097266",
+    "run_id": "51373814082",
+    "run_url": "https://github.com/i2mint/embody/actions/runs/51373814082",
     "server_url": "https://github.com"
   },
   "tools": {
-    "epythet": "0.2.22",
+    "epythet": "0.2.28",
     "sphinx": "9.1.1",
     "docutils": "0.22.4",
     "python": "3.12.16"
@@ -58,15 +58,15 @@
   },
   "site": {
     "modules_documented": 11,
-    "objects_documented": 157
+    "objects_documented": 135
   },
   "pypi": {
     "checked": true,
-    "latest": "0.1.11",
+    "latest": "0.1.12",
     "relation": "same",
     "error": null
   },
-  "reproduce": "git clone https://github.com/i2mint/embody && cd embody\ngit checkout 4b5c8635db102aa9c74350eaf985b51335e53d54\npip install \"epythet==0.2.22\"\nepythet quickstart . --ignore tests/ scrap/ examples/",
+  "reproduce": "git clone https://github.com/i2mint/embody && cd embody\ngit checkout 3dad1527cf13c4fe3b4a4d6ebbddc9dc8acce287\npip install \"epythet==0.2.28\"\nepythet quickstart . --ignore tests/ scrap/ examples/",
   "warnings": [],
   "alignment": {
     "aligned": true,

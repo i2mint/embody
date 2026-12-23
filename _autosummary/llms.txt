@@ -2,14 +2,13 @@
 
 > Generate templated objects
 
-
 ## Pages in this subsection
 
 - [embody](embody.html.md): Generate templated objects with advanced structural embodiment features.
 - [embody.base](embody.base.html.md): Core classes for embody: Context, Template, and Embodier.
 - [embody.graphviz_template](embody.graphviz_template.html.md): Graphviz templates
 - [embody.mappings](embody.mappings.html.md): Mapping interface wrappers for embodied objects.
-- [embody.naming](embody.naming.html.md): This module is about generating, validating, and operating on (parametrized) fields
+- [embody.naming](embody.naming.html.md): Generate, validate and operate on (parametrized) fields (i.e. strings, e.g. paths).
 - [embody.paths](embody.paths.html.md): Path addressing for nested data structures.
 - [embody.strategies](embody.strategies.html.md): Traversal strategies for template embodiment.
 - [embody.substitution](embody.substitution.html.md): Pattern matching and type-preserving substitution logic for templates.

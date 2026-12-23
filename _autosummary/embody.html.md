@@ -1249,14 +1249,14 @@ Unflatten a dictionary with tuple paths into a nested structure.
 
 ### Modules
 
-| [`base`](embody.base.html.md#module-embody.base)                           | Core classes for embody: Context, Template, and Embodier.                                                      |
-|----------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
-| [`graphviz_template`](embody.graphviz_template.html.md#module-embody.graphviz_template) | Graphviz templates                                                                                             |
-| [`mappings`](embody.mappings.html.md#module-embody.mappings)                   | Mapping interface wrappers for embodied objects.                                                               |
-| [`naming`](embody.naming.html.md#module-embody.naming)                       | This module is about generating, validating, and operating on (parametrized) fields (i.e. stings, e.g. paths). |
-| [`paths`](embody.paths.html.md#module-embody.paths)                         | Path addressing for nested data structures.                                                                    |
-| [`strategies`](embody.strategies.html.md#module-embody.strategies)               | Traversal strategies for template embodiment.                                                                  |
-| [`substitution`](embody.substitution.html.md#module-embody.substitution)           | Pattern matching and type-preserving substitution logic for templates.                                         |
-| [`templater`](embody.templater.html.md#module-embody.templater)                 | Base objects for definding templates                                                                           |
-| [`templating`](embody.templating.html.md#module-embody.templating)               | Making templates for various objects                                                                           |
-| [`util`](embody.util.html.md#module-embody.util)                           | Utility functions for embody: flattening, unflattening, and cycle detection.                                   |
+| [`base`](embody.base.html.md#module-embody.base)                           | Core classes for embody: Context, Template, and Embodier.                           |
+|----------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|
+| [`graphviz_template`](embody.graphviz_template.html.md#module-embody.graphviz_template) | Graphviz templates                                                                  |
+| [`mappings`](embody.mappings.html.md#module-embody.mappings)                   | Mapping interface wrappers for embodied objects.                                    |
+| [`naming`](embody.naming.html.md#module-embody.naming)                       | Generate, validate and operate on (parametrized) fields (i.e. strings, e.g. paths). |
+| [`paths`](embody.paths.html.md#module-embody.paths)                         | Path addressing for nested data structures.                                         |
+| [`strategies`](embody.strategies.html.md#module-embody.strategies)               | Traversal strategies for template embodiment.                                       |
+| [`substitution`](embody.substitution.html.md#module-embody.substitution)           | Pattern matching and type-preserving substitution logic for templates.              |
+| [`templater`](embody.templater.html.md#module-embody.templater)                 | Base objects for definding templates                                                |
+| [`templating`](embody.templating.html.md#module-embody.templating)               | Making templates for various objects                                                |
+| [`util`](embody.util.html.md#module-embody.util)                           | Utility functions for embody: flattening, unflattening, and cycle detection.        |
