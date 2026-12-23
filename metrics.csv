@@ -1,21 +1,21 @@
 metric,value
 schema_version,1.0
-timestamp,2026-12-23T15:41:18.668502Z
+timestamp,2026-12-23T15:41:22.253965Z
 commit_sha,61c4fdc719fff258e49e8e3a9e6eb79ffb65c8ce
 commit_message,Merge 74ba2f1a5cea7a7cdf1697135b894f8b7c0ee537 into 4b5c8635db102aa9c74350eaf985b51335e53d54
 python_version,3.10
-metrics.umpyre_stats.num_functions,5986
-metrics.umpyre_stats.num_classes,1515
-metrics.umpyre_stats.total_lines,238699
-metrics.umpyre_stats.empty_lines,29458
-metrics.umpyre_stats.comment_lines,13158
-metrics.umpyre_stats.docs_lines,28330
-metrics.umpyre_stats.function_lines,98492
-metrics.umpyre_stats.empty_lines_ratio,0.1234106552603907
-metrics.umpyre_stats.comment_lines_ratio,0.05512381702478854
-metrics.umpyre_stats.function_lines_ratio,0.4126200780061919
-metrics.umpyre_stats.mean_lines_per_function,16.4537253591714
-metrics.umpyre_stats.files_analyzed,564
+metrics.umpyre_stats.num_functions,6288
+metrics.umpyre_stats.num_classes,1576
+metrics.umpyre_stats.total_lines,244912
+metrics.umpyre_stats.empty_lines,30495
+metrics.umpyre_stats.comment_lines,13539
+metrics.umpyre_stats.docs_lines,29225
+metrics.umpyre_stats.function_lines,102814
+metrics.umpyre_stats.empty_lines_ratio,0.12451411119095838
+metrics.umpyre_stats.comment_lines_ratio,0.05528108055138172
+metrics.umpyre_stats.function_lines_ratio,0.419799764813484
+metrics.umpyre_stats.mean_lines_per_function,16.35082697201018
+metrics.umpyre_stats.files_analyzed,575
 metrics.umpyre_stats.pypi_version,0.1.11
 metrics.workflow_status.last_run_status,success
 metrics.workflow_status.last_success_timestamp,2026-12-23T15:41:05Z
@@ -36,4 +36,4 @@ metrics.coverage.branch_coverage,0.0
 metrics.coverage.statements_covered,0
 metrics.coverage.statements_total,0
 metrics.coverage.error,No coverage file found
-collection_duration_seconds,3.1253721714019775
+collection_duration_seconds,3.4501099586486816
