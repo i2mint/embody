@@ -1,6 +1,6 @@
 metric,value
 schema_version,1.0
-timestamp,2026-12-23T18:49:37.336510Z
+timestamp,2026-12-23T18:49:42.989099Z
 commit_sha,660cb55d7ae155e77e785d03c3091c57e69fcd76
 commit_message,"Tests for parsing, extraction, prefixes and separators in embody.naming (#5)
 
@@ -35,4 +35,4 @@ metrics.coverage.branch_coverage,0.0
 metrics.coverage.statements_covered,0
 metrics.coverage.statements_total,0
 metrics.coverage.error,No coverage file found
-collection_duration_seconds,0.7859947681427002
+collection_duration_seconds,0.774014949798584
