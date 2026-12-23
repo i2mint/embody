@@ -1,28 +1,28 @@
 metric,value
 schema_version,1.0
-timestamp,2026-12-23T15:46:35.921707Z
-commit_sha,9285e4470100d4ab5a4fe4b3583de78d999a22d6
-commit_message,"Say where the regexes go
+timestamp,2026-12-23T15:52:12.341675Z
+commit_sha,c2caa21499fb11f7463893d87ab3f348fafc445e
+commit_message,"embody.naming is dol.naming (#4)
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"
 python_version,3.10
 metrics.umpyre_stats.num_functions,5986
 metrics.umpyre_stats.num_classes,1515
-metrics.umpyre_stats.total_lines,238700
-metrics.umpyre_stats.empty_lines,29458
-metrics.umpyre_stats.comment_lines,13158
-metrics.umpyre_stats.docs_lines,28330
-metrics.umpyre_stats.function_lines,98492
-metrics.umpyre_stats.empty_lines_ratio,0.12341013824884793
-metrics.umpyre_stats.comment_lines_ratio,0.055123586091328024
-metrics.umpyre_stats.function_lines_ratio,0.41261834939254294
-metrics.umpyre_stats.mean_lines_per_function,16.4537253591714
+metrics.umpyre_stats.total_lines,238711
+metrics.umpyre_stats.empty_lines,29460
+metrics.umpyre_stats.comment_lines,13159
+metrics.umpyre_stats.docs_lines,28340
+metrics.umpyre_stats.function_lines,98502
+metrics.umpyre_stats.empty_lines_ratio,0.12341282973972711
+metrics.umpyre_stats.comment_lines_ratio,0.05512523511694057
+metrics.umpyre_stats.function_lines_ratio,0.4126412272580652
+metrics.umpyre_stats.mean_lines_per_function,16.455395923822252
 metrics.umpyre_stats.files_analyzed,564
 metrics.umpyre_stats.pypi_version,0.1.11
 metrics.workflow_status.last_run_status,success
-metrics.workflow_status.last_success_timestamp,2026-12-23T15:46:28Z
+metrics.workflow_status.last_success_timestamp,2026-12-23T15:51:43Z
 metrics.workflow_status.recent_failure_count,0
-metrics.workflow_status.run_url,https://github.com/i2mint/embody/actions/runs/51372572525
+metrics.workflow_status.run_url,https://github.com/i2mint/embody/actions/runs/51373818061
 metrics.workflow_status.total_runs_analyzed,10
 metrics.wily.cyclomatic_avg,0.0
 metrics.wily.maintainability_index,0.0
@@ -38,4 +38,4 @@ metrics.coverage.branch_coverage,0.0
 metrics.coverage.statements_covered,0
 metrics.coverage.statements_total,0
 metrics.coverage.error,No coverage file found
-collection_duration_seconds,2.602992057800293
+collection_duration_seconds,2.521083116531372
