@@ -33,7 +33,7 @@ classifiers = [
     "Topic :: Software Development :: Code Generators",
 ]
 authors = [{ name = "Thor Whalen" }]
-dependencies = ["dol"]
+dependencies = ["dol>=0.3.46"]
 
 [project.urls]
 Homepage = "https://github.com/i2mint/embody"
