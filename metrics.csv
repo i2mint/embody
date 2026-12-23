@@ -1,8 +1,10 @@
 metric,value
 schema_version,1.0
-timestamp,2026-12-23T18:41:50.854113Z
-commit_sha,c9737917d6b299efa3e6bf8f8ea43878fbce3918
-commit_message,Merge 8bd8a7a70dbf0057c585deba73ab65c3a1aee7c9 into 3dad1527cf13c4fe3b4a4d6ebbddc9dc8acce287
+timestamp,2026-12-23T18:47:50.154068Z
+commit_sha,e9c3d48433858698f3b523cc26c32a86a0194890
+commit_message,"Tests for extract as written and for a backslash separator
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"
 python_version,3.10
 metrics.umpyre_stats.num_functions,130
 metrics.umpyre_stats.num_classes,28
@@ -18,17 +20,17 @@ metrics.umpyre_stats.mean_lines_per_function,15.946153846153846
 metrics.umpyre_stats.files_analyzed,13
 metrics.umpyre_stats.pypi_version,0.1.12
 metrics.workflow_status.last_run_status,success
-metrics.workflow_status.last_success_timestamp,2026-12-23T18:41:40Z
+metrics.workflow_status.last_success_timestamp,2026-12-23T18:41:56Z
 metrics.workflow_status.recent_failure_count,0
-metrics.workflow_status.run_url,https://github.com/i2mint/embody/actions/runs/51409457091
+metrics.workflow_status.run_url,https://github.com/i2mint/embody/actions/runs/51409471563
 metrics.workflow_status.total_runs_analyzed,10
-metrics.wily.cyclomatic_avg,2.8526315789473684
-metrics.wily.maintainability_index,68.83505701020525
-metrics.wily.total_loc,3608
+metrics.wily.cyclomatic_avg,2.858638743455497
+metrics.wily.maintainability_index,68.75411606951359
+metrics.wily.total_loc,3615
 metrics.wily.files_analyzed,18
 metrics.coverage.line_coverage,0.0
 metrics.coverage.branch_coverage,0.0
 metrics.coverage.statements_covered,0
 metrics.coverage.statements_total,0
 metrics.coverage.error,No coverage file found
-collection_duration_seconds,0.7115025520324707
+collection_duration_seconds,0.6969966888427734
