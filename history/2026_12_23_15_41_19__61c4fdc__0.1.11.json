@@ -1,0 +1,47 @@
+{
+  "collection_duration_seconds": 3.1253721714019775,
+  "commit_message": "Merge 74ba2f1a5cea7a7cdf1697135b894f8b7c0ee537 into 4b5c8635db102aa9c74350eaf985b51335e53d54",
+  "commit_sha": "61c4fdc719fff258e49e8e3a9e6eb79ffb65c8ce",
+  "metrics": {
+    "coverage": {
+      "branch_coverage": 0.0,
+      "error": "No coverage file found",
+      "line_coverage": 0.0,
+      "statements_covered": 0,
+      "statements_total": 0
+    },
+    "umpyre_stats": {
+      "comment_lines": 13158,
+      "comment_lines_ratio": 0.05512381702478854,
+      "docs_lines": 28330,
+      "empty_lines": 29458,
+      "empty_lines_ratio": 0.1234106552603907,
+      "files_analyzed": 564,
+      "function_lines": 98492,
+      "function_lines_ratio": 0.4126200780061919,
+      "mean_lines_per_function": 16.4537253591714,
+      "num_classes": 1515,
+      "num_functions": 5986,
+      "pypi_version": "0.1.11",
+      "total_lines": 238699
+    },
+    "wily": {
+      "cyclomatic_avg": 0.0,
+      "error": "wily report failed: Usage: wily report [OPTIONS] FILE [METRICS]...\nTry 'wily report --help' for help.\n\nError: Invalid value for '-f' / '--format': 'json' is not one of 'CONSOLE', 'HTML'.\n",
+      "files_analyzed": 0,
+      "maintainability_index": 0.0,
+      "total_loc": 0
+    },
+    "workflow_status": {
+      "last_run_status": "success",
+      "last_success_timestamp": "2026-12-23T15:41:05Z",
+      "recent_failure_count": 0,
+      "run_url": "https://github.com/i2mint/embody/actions/runs/51371481413",
+      "total_runs_analyzed": 10
+    }
+  },
+  "python_version": "3.10",
+  "schema_version": "1.0",
+  "timestamp": "2026-12-23T15:41:18.668502Z",
+  "workflow_status": {}
+}

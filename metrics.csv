@@ -1,14 +1,8 @@
 metric,value
 schema_version,1.0
-timestamp,2026-12-23T15:40:58.936474Z
-commit_sha,74ba2f1a5cea7a7cdf1697135b894f8b7c0ee537
-commit_message,"embody.naming is dol.naming
-
-The module was a copy of `dol.naming`; it now re-exports it, with the same names.
-
-Behavior change, from dol's version: the literal text of a template is literal, so the dot of `{day}.wav` matches a dot only. Needs dol 0.3.46 or later.
-
-Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"
+timestamp,2026-12-23T15:41:18.668502Z
+commit_sha,61c4fdc719fff258e49e8e3a9e6eb79ffb65c8ce
+commit_message,Merge 74ba2f1a5cea7a7cdf1697135b894f8b7c0ee537 into 4b5c8635db102aa9c74350eaf985b51335e53d54
 python_version,3.10
 metrics.umpyre_stats.num_functions,5986
 metrics.umpyre_stats.num_classes,1515
@@ -24,9 +18,9 @@ metrics.umpyre_stats.mean_lines_per_function,16.4537253591714
 metrics.umpyre_stats.files_analyzed,564
 metrics.umpyre_stats.pypi_version,0.1.11
 metrics.workflow_status.last_run_status,success
-metrics.workflow_status.last_success_timestamp,2026-11-21T17:40:06Z
+metrics.workflow_status.last_success_timestamp,2026-12-23T15:41:05Z
 metrics.workflow_status.recent_failure_count,0
-metrics.workflow_status.run_url,https://github.com/i2mint/embody/actions/runs/44931257679
+metrics.workflow_status.run_url,https://github.com/i2mint/embody/actions/runs/51371481413
 metrics.workflow_status.total_runs_analyzed,10
 metrics.wily.cyclomatic_avg,0.0
 metrics.wily.maintainability_index,0.0
@@ -42,4 +36,4 @@ metrics.coverage.branch_coverage,0.0
 metrics.coverage.statements_covered,0
 metrics.coverage.statements_total,0
 metrics.coverage.error,No coverage file found
-collection_duration_seconds,2.4922070503234863
+collection_duration_seconds,3.1253721714019775
