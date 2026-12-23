@@ -17,7 +17,7 @@
 - [embody.templater](_autosummary/embody.templater.html.md): Base objects for definding templates
 - [embody.templating](_autosummary/embody.templating.html.md): Making templates for various objects
 - [embody.util](_autosummary/embody.util.html.md): Utility functions for embody: flattening, unflattening, and cycle detection.
-- [About this build](about-this-build.html.md): This documentation was built on 2026-12-23 15:53 UTC from commit 3dad152 on branch master, for embod...
+- [About this build](about-this-build.html.md): This documentation was built on 2026-12-23 18:50 UTC from commit 42d671f on branch master, for embod...
 
 ## Optional
 

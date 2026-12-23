@@ -1,6 +1,6 @@
 # About this build
 
-This documentation was built on **2026-12-23 15:53 UTC** from commit 3dad152 on branch master, for **embody 0.1.12** (from pyproject.toml).
+This documentation was built on **2026-12-23 18:50 UTC** from commit 42d671f on branch master, for **embody 0.1.13** (from pyproject.toml).
 
 #### NOTE
 Nothing suggests a mismatch: the tree was clean at the commit above, and the documented version is the one on PyPI.
@@ -9,9 +9,9 @@ Nothing suggests a mismatch: the tree was clean at the commit above, and the doc
 
 |                     |                                          |
 |---------------------|------------------------------------------|
-| Commit              | 3dad1527cf13c4fe3b4a4d6ebbddc9dc8acce287 |
+| Commit              | 42d671f734b170566264d2e2767ddbd525f9d0a3 |
 | Branch              | master                                   |
-| Tags at this commit | 0.1.12                                   |
+| Tags at this commit | 0.1.13                                   |
 | Working tree        | clean                                    |
 | Remote              | https://github.com/i2mint/embody         |
 
@@ -20,15 +20,15 @@ Nothing suggests a mismatch: the tree was clean at the commit above, and the doc
 |              |                                                                               |
 |--------------|-------------------------------------------------------------------------------|
 | Repository   | i2mint/embody                                                                 |
-| Run          | 51373814082                                                                   |
+| Run          | 51411081704                                                                   |
 | Ref          | refs/heads/master                                                             |
-| Event commit | c2caa21499fb11f7463893d87ab3f348fafc445e (in the history of the built commit) |
+| Event commit | 660cb55d7ae155e77e785d03c3091c57e69fcd76 (in the history of the built commit) |
 
 ## Tools
 
 |          |         |
 |----------|---------|
-| epythet  | 0.2.28  |
+| epythet  | 0.2.32  |
 | Sphinx   | 9.1.1   |
 | docutils | 0.22.4  |
 | Python   | 3.12.16 |
@@ -47,14 +47,14 @@ Nothing suggests a mismatch: the tree was clean at the commit above, and the doc
 
 ## Package on PyPI
 
-Latest release: 0.1.12, the same as the documented version.
+Latest release: 0.1.13, the same as the documented version.
 
 ## Reproduce
 
 ```bash
 git clone https://github.com/i2mint/embody && cd embody
-git checkout 3dad1527cf13c4fe3b4a4d6ebbddc9dc8acce287
-pip install "epythet==0.2.28"
+git checkout 42d671f734b170566264d2e2767ddbd525f9d0a3
+pip install "epythet==0.2.32"
 epythet quickstart . --ignore tests/ scrap/ examples/
 ```
 
