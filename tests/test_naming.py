@@ -79,6 +79,10 @@ def test_extract_gives_one_field(loaves, field):
     assert loaves.extract(field, KEY) == PARSED[field]
 
 
+def test_extract_gives_a_field_as_it_is_written(loaves):
+    assert (loaves.extract("start", KEY), loaves.extract("end", KEY)) == ("600", "645")
+
+
 @pytest.mark.parametrize(
     "prefix",
     [
@@ -121,6 +125,9 @@ def test_a_field_stops_at_the_separator_unless_its_pattern_says_otherwise():
     comma = embody.naming.StrTupleDict("{shop},{loaf}", sep=",")
     assert comma.str_to_dict("north/west,rye") == {"shop": "north/west", "loaf": "rye"}
     assert not comma.is_valid("north,west,rye")
+    backslash = embody.naming.StrTupleDict("{shop}/kept/{loaf}", sep="\\")
+    assert backslash.is_valid("north/kept/rye/dark")
+    assert not backslash.is_valid("north/kept/rye\\dark")
     anything = embody.naming.StrTupleDict(
         "{shop}/kept/{loaf}", format_dict={"loaf": ".+"}, sep="/"
     )
